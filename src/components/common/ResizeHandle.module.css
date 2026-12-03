@@ -1,0 +1,21 @@
+.horizontal {
+  width: 4px;
+  height: 100%;
+  cursor: col-resize;
+  background: var(--border);
+  transition: background var(--transition-fast);
+}
+.horizontal:hover, .horizontal:active {
+  background: var(--blue);
+}
+
+.vertical {
+  height: 4px;
+  width: 100%;
+  cursor: row-resize;
+  background: var(--border);
+  transition: background var(--transition-fast);
+}
+.vertical:hover, .vertical:active {
+  background: var(--blue);
+}

@@ -1,0 +1,204 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  color: var(--text);
+  min-height: 420px;
+}
+
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+/* Upload Dropzone */
+.dropzone {
+  border: 2px dashed var(--border2);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: var(--space-8) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.dropzone:hover,
+.dropzone.dragOver {
+  border-color: var(--blue);
+  background: rgba(88, 166, 255, 0.08);
+}
+
+.dropzoneIcon {
+  color: var(--blue);
+}
+
+.dropzoneTitle {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.dropzoneSubtitle {
+  font-size: 12px;
+  color: var(--text2);
+}
+
+.fileFormats {
+  font-family: var(--font);
+  font-size: 11px;
+  color: var(--text3);
+  margin-top: var(--space-1);
+}
+
+.filePreviewCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.filePreviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fileName {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.formatBadge {
+  font-family: var(--font);
+  font-size: 11px;
+  background: rgba(88, 166, 255, 0.15);
+  color: var(--blue);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+}
+
+/* Paste Area */
+.pasteTextarea {
+  width: 100%;
+  height: 180px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 12px;
+  line-height: 1.4;
+  padding: var(--space-3);
+  outline: none;
+  resize: vertical;
+  transition: border-color var(--transition-fast);
+}
+
+.pasteTextarea:focus {
+  border-color: var(--blue);
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.inputGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex: 1;
+}
+
+.inputLabel {
+  font-size: 12px;
+  color: var(--text2);
+  white-space: nowrap;
+}
+
+.textInput {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 6px 10px;
+  font-size: 12px;
+  font-family: var(--font-ui);
+  outline: none;
+}
+
+.textInput:focus {
+  border-color: var(--blue);
+}
+
+.selectInput {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 6px 10px;
+  font-size: 12px;
+  font-family: var(--font-ui);
+  outline: none;
+}
+
+.selectInput:focus {
+  border-color: var(--blue);
+}
+
+.statsBar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  font-size: 12px;
+  color: var(--text2);
+}
+
+.statsItem {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.statsItem strong {
+  font-family: var(--font);
+  color: var(--text);
+}
+
+.errorBox {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: rgba(255, 123, 114, 0.1);
+  border: 1px solid var(--red);
+  border-radius: var(--radius-sm);
+  padding: var(--space-2) var(--space-3);
+  color: var(--red);
+  font-size: 12px;
+}
+
+.buttonRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}

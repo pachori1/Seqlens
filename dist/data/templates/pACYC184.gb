@@ -1,0 +1,63 @@
+LOCUS       pACYC184             2164 bp    DNA     circular SYN 28-AUG-2026
+DEFINITION  p15A origin dual chloramphenicol/tetracycline resistance vector
+ACCESSION   X06403
+VERSION     X06403.1
+KEYWORDS    .
+SOURCE      Synthetic cloning vector
+  ORGANISM  Synthetic cloning vector
+            .
+FEATURES             Location/Qualifiers
+     resistance      201..860
+                     /label="CmR (cat)"
+                     /note="Chloramphenicol acetyltransferase confers resistance
+                      to chloramphenicol"
+                     /gene="cat"
+                     /product="chloramphenicol acetyltransferase"
+     resistance      complement(1501..2691)
+                     /label="TetR (tetA)"
+                     /note="Tetracycline efflux pump confers resistance to tetra
+                     cycline"
+                     /gene="tetA"
+     rep_origin      3201..3801
+                     /label="rep_origin (p15A)"
+                     /note="p15A origin of replication compatible with ColE1/pUC
+                     /pBR322 origins"
+ORIGIN
+        1 ttctcatgtt tgacagctta tcatcgataa gctttaatgc ggtagtttat cacagttaaa
+       61 ttgctaacgc agtcaggcac cgtgtatgaa atctaacaat gcgctcatcg tcatcctcgg
+      121 caccgtcacc ctggatgctg taggcatagg cttggttatg ccggtactgc cgggcctctt
+      181 gcgggatatc gtccattccg acagcatcgc cagtcactat ggcgtgctgc tagcgctata
+      241 tgcgttgatg caatttctat gcgcacccgt tctcggagca ctgtccgacc gctttggccg
+      301 ccgcccagtc ctgctcgctt cgctacttgg agccactatc gactacgcga tcatggcgac
+      361 cacacccgtc ctgtggatcc tctacgccgg acgcatcgtg gccggcatca ccggcgccac
+      421 aggtgcggtt gctggcgcct atatcgccga catcaccgat ggggaagatc gggctcgcca
+      481 cttcgggctc atgagcgctt gtttcggcgt gggtatggtg gcaggccccg tggccggggg
+      541 actgttgggc gccatctcct tgcatgcacc attccttgcg gcggcggtgc tcaacggcct
+      601 caacctacta ctgggctgct tcctaatgca ggagtcgcat aagggagagc gtcgaccgat
+      661 gcccttgaga gccttcaacc cagtcagctc cttccggtgg gcgcggggca tgactatcgt
+      721 cgccgcactt atgactgtct tctttatcat gcaactcgta ggacaggtgc cggcagcgct
+      781 ctgggtcatt ttcggcgagg accgctttcg ctggagcgcg acgatgatcg gcctgtcgct
+      841 tgcggtattc ggaatcttgc acgccctcgc tcaagccttc gtcactggtc ccgccaccaa
+      901 acgtttcggc gagaagcagg ccattatcgc cggcatggcg gccgacgcgc tgggctacgt
+      961 cttgctggcg ttcgcgacgc gaggctggat ggccttcccc attatgattc ttctcgcttc
+     1021 cggcggcatc gggatgcccg cgttgcaggc catgctgtcc aggcaggtag atgacgacca
+     1081 tcagggacag cttcaaggat cgctcgcggc tcttaccagc ctaacttcga tcattggacc
+     1141 gctgatcgtc acggcgattt atgccgcctc ggcgagcaca tggaacgggt tggcatggat
+     1201 tgtaggcgcc gccctatacc ttgtctgcct ccccgcgttg cgtcgcggtg catggagccg
+     1261 ggccacctcg acctgaatgg aagccggcgg cacctcgcta acggattcac cactccaaga
+     1321 attggagcca atcaattctt gcggagaact gtgaatgcgc aaaccaaccc ttggcagaac
+     1381 atatccatcg cgtccgccat ctccagcagc cgcacgcggc gcatctcggg cagcgttggg
+     1441 tcctggccac gggtgcgcat gatcgtgctc ctgtcgttga ggacccggct aggctggcgg
+     1501 ggttgcctta ctggttagca gaatgaatcc tccataccga gttctacggt cagcttactc
+     1561 gccttgacag gtaaaagaat tctccatgat ggcgatgagg ctactgtacg gaggtgagtt
+     1621 tccttttttc gaacaaaacg gtcacgctca ggattgcctc ggggactcta gtgctcatca
+     1681 ctctcgacat tctcgccgta gagtaccggg ctactttgca gttttttaac gccgaacagc
+     1741 cgcggtgggg cttttctttc ctctcgcttt tccacttccc gggatacttt cgacggtcct
+     1801 ccttttccgt tgtcaggttc tcggacgccc ttgaagattt tccggcgttt cgtcccaact
+     1861 cgtgcccaga ctgcgctcct cggcatctac tttccggctt tttgaccgtt tctgggtttc
+     1921 gatttccccg gtcgcgcgtt tcggtgatga cggtgaaaac ctctgacaca tgcagctccc
+     1981 ggagacggtc acagcttgtc tgtaagcgga tgccgggagc agacaagccc gtcagggcgc
+     2041 gtcagcgggt gttggcgggt gtcggggctg gcttaactat gcggcatcag agcagattgt
+     2101 actgagagtg caccatatgc ggtgtgaaat accgcacaga tgcgtaagga gaaaataccg
+     2161 catc
+//

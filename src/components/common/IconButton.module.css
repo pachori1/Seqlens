@@ -1,0 +1,53 @@
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  padding: 4px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.iconBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.default {
+  background: transparent;
+  color: var(--text2);
+}
+.default:hover:not(:disabled) {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: var(--border2);
+}
+
+.active {
+  background: var(--surface2);
+  color: var(--blue);
+  border-color: var(--blue);
+}
+
+.danger {
+  background: transparent;
+  color: var(--red);
+}
+.danger:hover:not(:disabled) {
+  background: var(--surface2);
+  border-color: var(--border2);
+}
+
+.sm {
+  width: 24px;
+  height: 24px;
+}
+.md {
+  width: 28px;
+  height: 28px;
+}
+.lg {
+  width: 32px;
+  height: 32px;
+}

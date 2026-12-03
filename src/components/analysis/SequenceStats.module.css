@@ -1,0 +1,365 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-4);
+  color: var(--text);
+  font-family: var(--font-ui);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: var(--space-3);
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.titleGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: rgba(88, 166, 255, 0.12);
+  color: var(--blue);
+}
+
+.sequenceName {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.badgesGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.badgeTopology {
+  background: rgba(188, 140, 255, 0.15);
+  color: var(--purple);
+  border: 1px solid rgba(188, 140, 255, 0.3);
+}
+
+.badgeSource {
+  background: rgba(88, 166, 255, 0.12);
+  color: var(--blue);
+  border: 1px solid rgba(88, 166, 255, 0.25);
+}
+
+.badgeLen {
+  background: var(--surface);
+  color: var(--text2);
+  font-family: var(--font);
+  font-size: 12px;
+  border: 1px solid var(--border);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-3);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text2);
+}
+
+.cardHeaderTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cardHeaderIcon {
+  color: var(--text3);
+}
+
+/* Molecular Weight styles */
+.mwValues {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.mwItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mwType {
+  font-size: 11px;
+  color: var(--text3);
+}
+
+.mwValue {
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.mwSubValue {
+  font-family: var(--font);
+  font-size: 10px;
+  color: var(--text3);
+}
+
+/* GC Meter styles */
+.gcMeterContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.gcStatsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.gcStatItem {
+  display: flex;
+  flex-direction: column;
+}
+
+.gcStatLabel {
+  font-size: 11px;
+  color: var(--text3);
+}
+
+.gcStatPercent {
+  font-family: var(--font);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.gcText {
+  color: var(--base-G);
+}
+
+.atText {
+  color: var(--base-A);
+}
+
+.barTrack {
+  height: 10px;
+  background: var(--surface2);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  display: flex;
+  border: 1px solid var(--border);
+}
+
+.barGC {
+  background: linear-gradient(90deg, var(--base-C), var(--base-G));
+  height: 100%;
+  transition: width var(--transition-base);
+}
+
+.barAT {
+  background: linear-gradient(90deg, var(--base-A), var(--base-T));
+  height: 100%;
+  transition: width var(--transition-base);
+}
+
+/* Base Counts Grid */
+.baseGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-2);
+}
+
+.baseCard {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 6px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  text-align: center;
+}
+
+.baseA {
+  border-left: 3px solid var(--base-A);
+}
+
+.baseT {
+  border-left: 3px solid var(--base-T);
+}
+
+.baseG {
+  border-left: 3px solid var(--base-G);
+}
+
+.baseC {
+  border-left: 3px solid var(--base-C);
+}
+
+.baseLetter {
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.letterA {
+  color: var(--base-A);
+}
+
+.letterT {
+  color: var(--base-T);
+}
+
+.letterG {
+  color: var(--base-G);
+}
+
+.letterC {
+  color: var(--base-C);
+}
+
+.baseCount {
+  font-family: var(--font);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.basePercent {
+  font-family: var(--font);
+  font-size: 10px;
+  color: var(--text2);
+}
+
+.ambiguousRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text3);
+  padding-top: 4px;
+  border-top: 1px dashed var(--border);
+  font-family: var(--font);
+}
+
+/* Features & Cutters Counts */
+.featuresRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.featureStatItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  background: var(--surface2);
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+}
+
+.featureStatIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text2);
+  flex-shrink: 0;
+}
+
+.featureStatInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.featureStatNum {
+  font-family: var(--font);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.1;
+}
+
+.featureStatLabel {
+  font-size: 10px;
+  color: var(--text3);
+}
+
+/* Empty State */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8);
+  gap: var(--space-3);
+  text-align: center;
+  color: var(--text3);
+}
+
+.emptyStateIcon {
+  color: var(--text3);
+}
+
+.emptyStateText {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text2);
+}
+
+.emptyStateSubtext {
+  font-size: 12px;
+  color: var(--text3);
+}

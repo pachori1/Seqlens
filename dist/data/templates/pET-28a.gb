@@ -1,0 +1,64 @@
+LOCUS       pET-28a(+)           1640 bp    DNA     circular SYN 28-AUG-2026
+DEFINITION  T7 promoter expression vector with N-terminal His-Tag and Thrombin site
+ACCESSION   pET-28a
+VERSION     pET-28a.1
+KEYWORDS    .
+SOURCE      Synthetic expression vector
+  ORGANISM  Synthetic expression vector
+            .
+FEATURES             Location/Qualifiers
+     promoter        371..390
+                     /label="T7 promoter"
+                     /note="Promoter for bacteriophage T7 RNA polymerase"
+     tag             271..289
+                     /label="His-Tag (N-term)"
+                     /note="6xHis affinity tag for immobilized metal affinity ch
+                     romatography"
+     resistance      complement(3996..4810)
+                     /label="KanR (aphA)"
+                     /note="Aminoglycoside 3-phosphotransferase confers resistan
+                     ce to kanamycin"
+                     /gene="aphA-1"
+                     /product="kanamycin resistance protein"
+     CDS             complement(766..1848)
+                     /label="lacI repressor"
+                     /note="lac repressor protein inhibits transcription from la
+                     c operator"
+                     /gene="lacI"
+                     /product="lac repressor"
+     rep_origin      complement(3271..3890)
+                     /label="rep_origin (pBR322)"
+                     /note="pBR322 origin of replication"
+     terminator      26..73
+                     /label="T7 terminator"
+                     /note="Transcription terminator for T7 RNA polymerase"
+ORIGIN
+        1 atccggatat agttcctcct ttcagcaaaa aacccctcaa gacccgttta gaggccccaa
+       61 ggggttatgc tagttattgc tcagcggtgg cagcagccaa ctcagcttcc tttcgggctt
+      121 tgttagcagc cggatctcag tggtggtggt ggtggtgctc gagtgcggcc gcaagcttgt
+      181 cgacggagct cgaattcgga tccgatatcg atgccatggt atatctcctt cttaaagtta
+      241 aacaaaatta tttctagagg ggaattgtta tccgctcaca attcccctat agtgagtcgt
+      301 attaatttcg cgggatcgag atctcgatcc tctacgccgg acgcatcgtg gccggcatca
+      361 ccggcgccac aggtgcggtt gctggcgcct atatcgccga catcaccgat ggggaagatc
+      421 gggctcgcca cttcgggctc atgagcgctt gtttcggcgt gggtatggtg gcaggccccg
+      481 tggccggggg actgttgggc gccatctcct tgcatgcacc attccttgcg gcggcggtgc
+      541 tcaacggcct caacctacta ctgggctgct tcctaatgca ggagtcgcat aagggagagc
+      601 gtcgaccgat gcccttgaga gccttcaacc cagtcagctc cttccggtgg gcgcggggca
+      661 tgactatcgt cgccgcactt atgactgtct tctttatcat gcaactcgta ggacaggtgc
+      721 cggcagcgct ctgggtcatt ttcggcgagg accgctttcg ctggagcgcg acgatgatcg
+      781 gcctgtcgct tgcggtattc ggaatcttgc acgccctcgc tcaagccttc gtcactggtc
+      841 ccgccaccaa acgtttcggc gagaagcagg ccattatcgc cggcatggcg gccgacgcgc
+      901 tgggctacgt cttgctggcg ttcgcgacgc gaggctggat ggccttcccc attatgattc
+      961 ttctcgcttc cggcggcatc gggatgcccg cgttgcaggc catgctgtcc aggcaggtag
+     1021 atgacgacca tcagggacag cttcaaggat cgctcgcggc tcttaccagc ctaacttcga
+     1081 tcattggacc gctgatcgtc acggcgattt atgccgcctc ggcgagcaca tggaacgggt
+     1141 tggcatggat tgtaggcgcc gccctatacc ttgtctgcct ccccgcgttg cgtcgcggtg
+     1201 catggagccg ggccacctcg acctgaatgg aagccggcgg cacctcgcta acggattcac
+     1261 cactccaaga attggagcca atcaattctt gcggagaact gtgaatgcgc aaaccaaccc
+     1321 ttggcagaac atatccatcg cgtccgccat ctccagcagc cgcacgcggc gcatctcggg
+     1381 cagcgttggg tcctggccac gggtgcgcat gatcgtgctc ctgtcgttga ggacccggct
+     1441 aggctggcgg ggttgcctta ctggttagca gaatgaatcc tccataccga gttctacggt
+     1501 cagcttactc gccttgacag gtaaaagaat tctccatgat ggcgatgagg ctactgtacg
+     1561 gaggtgagtt tccttttttc gaacaaaacg gtcacgctca ggattgcctc ggggactcta
+     1621 gtgctcatca ctctcgacat
+//

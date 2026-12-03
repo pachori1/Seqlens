@@ -1,0 +1,148 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  color: var(--text);
+}
+
+.searchBar {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: var(--space-3);
+  color: var(--text2);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text);
+  padding: var(--space-2) var(--space-3) var(--space-2) 36px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+
+.searchInput:focus {
+  border-color: var(--blue);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text2);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.plasmidsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  max-height: 380px;
+  overflow-y: auto;
+  padding-right: var(--space-1);
+}
+
+.plasmidCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  transition: all var(--transition-fast);
+}
+
+.plasmidCard:hover {
+  background: var(--surface2);
+  border-color: var(--border2);
+}
+
+.plasmidInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.plasmidTitleRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.plasmidName {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.addgeneBadge {
+  font-family: var(--font);
+  font-size: 10px;
+  background: rgba(88, 166, 255, 0.15);
+  color: var(--blue);
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+}
+
+.sizeBadge {
+  font-family: var(--font);
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text2);
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+}
+
+.plasmidDesc {
+  font-size: 12px;
+  color: var(--text2);
+  line-height: 1.35;
+}
+
+.tagsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: 2px;
+}
+
+.tag {
+  font-size: 11px;
+  color: var(--text3);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.tag strong {
+  color: var(--text2);
+  font-weight: 500;
+}
+
+.noResults {
+  text-align: center;
+  padding: var(--space-6);
+  color: var(--text2);
+  font-size: 13px;
+}

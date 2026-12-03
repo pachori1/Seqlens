@@ -1,0 +1,24 @@
+.controls {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 3px;
+  background: rgba(31, 44, 55, 0.96);
+  backdrop-filter: blur(10px);
+  border: 1px solid #465b69;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+  padding: 5px;
+  z-index: 10;
+}
+.controls button { color:#c8d9e3; }
+.controls button:hover:not(:disabled) { background:#324554; color:#fff; border-color:#7a9aac; }
+.controls button[title*="Toggle"] { color:#7fc6ff; }
+
+.separator {
+  width: 1px;
+  background: #465b69;
+  margin: 3px 4px;
+}

@@ -1,0 +1,64 @@
+LOCUS       pcDNA3.1(+)          1639 bp    DNA     circular SYN 28-AUG-2026
+DEFINITION  Standard high-level constitutive mammalian expression vector
+ACCESSION   pcDNA3.1
+VERSION     pcDNA3.1.1
+KEYWORDS    .
+SOURCE      Mammalian expression vector
+  ORGANISM  Mammalian expression vector
+            .
+FEATURES             Location/Qualifiers
+     promoter        210..864
+                     /label="CMV promoter"
+                     /note="Human cytomegalovirus immediate-early promoter/enhan
+                     cer"
+     promoter        865..883
+                     /label="T7 promoter"
+                     /note="T7 promoter for in vitro transcription"
+     terminator      1021..1235
+                     /label="BGH polyA signal"
+                     /note="Bovine growth hormone polyadenylation signal"
+     resistance      2151..2945
+                     /label="NeoR / KanR (G418)"
+                     /note="Neomycin phosphotransferase confers G418/neomycin re
+                     sistance"
+                     /gene="neo"
+                     /product="neomycin phosphotransferase II"
+     resistance      complement(4436..5296)
+                     /label="AmpR (bla)"
+                     /note="Beta-lactamase confers ampicillin resistance in bact
+                     eria"
+                     /gene="bla"
+                     /product="beta-lactamase"
+     rep_origin      complement(3675..4348)
+                     /label="pUC origin"
+                     /note="High-copy plasmid origin of replication in E. coli"
+ORIGIN
+        1 gacggatcgg gagatctccc gatcccctat ggtgcactct cagtacaatc tgctctgatg
+       61 ccgcatagtt aagccagtat ctgctccctg cttgtgtgtt ggaggtcgct gagtagtgcg
+      121 cgagcaaaat ttaagctaca acaaggcaag gcttgaccga caattgcatg aagaatctgc
+      181 ttagggttag gcgttttgcg ctgcttcgcg atgtacgggc cagatatacg cgttgacatt
+      241 gattattgac tagttattaa tagtaatcaa ttacggggtc attagttcat agcccatata
+      301 tggagttccg cgttacataa cttacggtaa atggcccgcc tggctgaccg cccaacgacc
+      361 cccgcccatt gacgtcaata atgacgtatg ttcccatagt aacgccaata gggactttcc
+      421 attgacgtca atgggtggag tatttacggt aaactgccca cttggcagta catcaagtgt
+      481 atcatatgcc aagtacgccc cctattgacg tcaatgacgg taaatggccc gcctggcatt
+      541 atgcccagta catgacctta tgggactttc ctacttggca gtacatctac gtattagtca
+      601 tcgctattac catggtgatg cggttttggc agtacatcaa tgggcgtgga tagcggtttg
+      661 actcacgggg atttccaagt ctccacccca ttgacgtcaa tgggagtttg ttttggcacc
+      721 aaaatcaacg ggactttcca aaatgtcgta acaactccgc cccattgacg caaatgggcg
+      781 gtaggcgtgt acggtgggag gtctatataa gcagagctct ctggctaact agagaaccca
+      841 ctgcttactg gcttatcgaa attaatacga ctcactatag ggagacccaa gctggctagt
+      901 taagcttggt accgagctcg gatccactag tccagtgtgg tggaattctg cagatatcca
+      961 gcacagtggc ggccgctcga gtctagaggg cccgtttaaa cccgctgatc agcctcgact
+     1021 gtgccttcta gttgccagcc atctgttgtt tgcccctccc ccgtgccttc cttgaccctg
+     1081 gaaggtgcca ctcccactgt cctttcctaa taaaatgagg aaattgcatc gcattgtctg
+     1141 agtaggtgtc attctattct ggggggtggg gtggggcagg acagcaaggg ggaggattgg
+     1201 gaagacaata gcaggcatgc tggggatgcg gtgggctcta tggcttctga ggcggaaaga
+     1261 accagctggg gctctagggg gtatccccac gcgccctgta gcggcgcatt aagcgcggcg
+     1321 ggtgtggtgg ttacgcgcag cgtgaccgct acacttgcca gcgccctagc gcccgctcct
+     1381 ttcgctttct tcccttcctt tctcgccacg ttcgccggct ttccccgtca agctctaaat
+     1441 cgggggctcc ctttagggtt ccgatttagt gctttacggc acctcgaccc caaaaaactt
+     1501 gattagggtg atggttcacg tagtgggcca tcgccctgat agacggtttt tcgccctttg
+     1561 acgttggagt ccacgttctt taatagtgga ctcttgttcc aaactggaac aacactcaac
+     1621 cctatctcgg tctattctt
+//

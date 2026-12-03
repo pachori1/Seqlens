@@ -1,0 +1,308 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  width: 100%;
+}
+
+.topControls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 10px;
+  color: var(--text3);
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchInput {
+  width: 100%;
+  height: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 0 var(--space-8) 0 32px;
+  color: var(--text);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  outline: none;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.searchInput:focus {
+  border-color: var(--blue);
+  background: var(--surface2);
+}
+
+.searchInput::placeholder {
+  color: var(--text3);
+}
+
+.clearButton {
+  position: absolute;
+  right: 8px;
+  background: transparent;
+  border: none;
+  color: var(--text3);
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clearButton:hover {
+  color: var(--text);
+}
+
+.presetsAndActions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.presetPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+  transition: all var(--transition-fast);
+}
+
+.pill:hover {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: var(--border2);
+}
+
+.pillActive {
+  background: rgba(88, 166, 255, 0.15);
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.actionButtons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.actionBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.actionBtn:hover {
+  background: var(--surface2);
+  color: var(--text);
+  border-color: var(--border2);
+}
+
+.listContainer {
+  width: 100%;
+  max-height: 360px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg2);
+}
+
+.listTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+
+.listTable thead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.th {
+  padding: 8px 10px;
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text3);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.thCheckbox {
+  width: 32px;
+  text-align: center;
+}
+
+.tr {
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.tr:hover {
+  background: var(--surface);
+}
+
+.trSelected {
+  background: rgba(88, 166, 255, 0.06);
+}
+
+.td {
+  padding: 7px 10px;
+  vertical-align: middle;
+  color: var(--text);
+}
+
+.tdCheckbox {
+  width: 32px;
+  text-align: center;
+}
+
+.checkboxInput {
+  cursor: pointer;
+  width: 15px;
+  height: 15px;
+  accent-color: var(--blue);
+}
+
+.enzymeName {
+  font-weight: 600;
+  color: var(--text);
+  font-family: var(--font-ui);
+}
+
+.commonBadge {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 9px;
+  padding: 1px 4px;
+  border-radius: var(--radius-sm);
+  background: rgba(57, 211, 83, 0.15);
+  color: var(--green);
+  font-weight: 600;
+}
+
+.recSeq {
+  font-family: var(--font);
+  color: var(--text2);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+.overhangBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 10px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.overhang5 {
+  background: rgba(88, 166, 255, 0.15);
+  color: var(--blue);
+}
+
+.overhang3 {
+  background: rgba(188, 140, 255, 0.15);
+  color: var(--purple);
+}
+
+.overhangBlunt {
+  background: rgba(227, 179, 65, 0.15);
+  color: var(--gold);
+}
+
+.suppliersList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.supplierTag {
+  font-size: 9px;
+  font-family: var(--font-ui);
+  padding: 1px 4px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text3);
+}
+
+.emptyState {
+  padding: var(--space-6);
+  text-align: center;
+  color: var(--text3);
+  font-size: 13px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.footerCount {
+  font-size: 12px;
+  color: var(--text2);
+  font-family: var(--font-ui);
+}
+
+.footerCountHighlight {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.footerActions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}

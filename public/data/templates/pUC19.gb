@@ -1,0 +1,78 @@
+LOCUS       pUC19                2241 bp    DNA     circular SYN 28-AUG-2026
+DEFINITION  Classic high-copy E. coli cloning vector with blue/white selection
+ACCESSION   L09137
+VERSION     L09137.1
+KEYWORDS    .
+SOURCE      Escherichia coli / Cloning Vector
+  ORGANISM  Escherichia coli / Cloning Vector
+            .
+FEATURES             Location/Qualifiers
+     resistance      complement(806..1666)
+                     /label="AmpR (bla)"
+                     /note="Beta-lactamase confers resistance to ampicillin and 
+                     carbenicillin"
+                     /translation="MSIQHFRVALIPFFAAFCLPVFAHPETLVKVKDAEDQLGARVGYI
+                     ELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRVDAGQEQLGRRIHYSQNDLVEYS
+                     PVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRW
+                     EPELNEAIPNDERDTTMPAAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSA
+                     LPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGAS
+                     LIKHW"
+                     /gene="bla"
+                     /product="beta-lactamase"
+     rep_origin      complement(1819..2507)
+                     /label="rep_origin (pUC)"
+                     /note="High-copy-number ColE1-derived origin of replication
+                     "
+     CDS             complement(146..451)
+                     /label="lacZ_alpha"
+                     /note="LacZ alpha-peptide for blue/white screening"
+                     /translation="MTMITNSSSVPGDPLESTCRHASTSSPTLMGTSSGCS"
+                     /gene="lacZ"
+                     /product="beta-galactosidase alpha peptide"
+     promoter        complement(501..531)
+                     /label="lac promoter"
+                     /note="Promoter for the E. coli lac operon"
+     misc_feature    396..451
+                     /label="MCS (Multiple Cloning Site)"
+                     /note="EcoRI, SacI, KpnI, SmaI, BamHI, XbaI, SalI, PstI, Sp
+                     hI, HindIII"
+ORIGIN
+        1 tcgcgcgttt cggtgatgac ggtgaaaacc tctgacacat gcagctcccg gagacggtca
+       61 cagcttgtct gtaagcggat gccgggagca gacaagcccg tcagggcgcg tcagcgggtg
+      121 ttggcgggtg tcggggctgg cttaactatg cggcatcaga gcagattgta ctgagagtgc
+      181 accatatgcg gtgtgaaata ccgcacagat gcgtaaggag aaaataccgc atcaggcgct
+      241 cttccgcttc ctcgctcact gactcgctgc gctcggtcgt tcggctgcgg cgagcggtat
+      301 cagctcactc aaaggcggta atacggttat ccacagaatc aggggataac gcaggaaaga
+      361 acatgtgagc aaaaggccag caaaaggcca ggaaccgtaa aaaggccgcg ttgctggcgt
+      421 ttttccatag gctccgcccc cctgacgagc atcacaaaaa tcgacgctca agtcagaggt
+      481 ggcgaaaccc gacaggacta taaagatacc aggcgtttcc ccctggaagc tccctcgtgc
+      541 gctctcctgt tccgaccctg ccgcttaccg gatacctgtc cgcctttctc ccttcgggaa
+      601 gcgtggcgct ttctcatagc tcacgctgta ggtatctcag ttcggtgtag gtcgttcgct
+      661 ccaagctggg ctgtgtgcac gaaccccccg ttcagcccga ccgctgcgcc ttatccggta
+      721 actatcgtct tgagtccaac ccggtaagac acgacttatc gccactggca gcagccactg
+      781 gtaacaggat tagcagagcg aggtatgtag gcggtgctac agagttcttg aagtggtggc
+      841 ctaactacgg ctacactaga aggacagtat ttggtatctg cgctctgctg aagccagtta
+      901 ccttcggaaa aagagttggt agctcttgat ccggcaaaca aaccaccgct ggtagcggtg
+      961 gtttttttgt ttgcaagcag cagattacgc gcagaaaaaa aggatctcaa gaagatcctt
+     1021 tgatcttttc tacggggtct gacgctcagt ggaacgaaaa ctcacgttaa gggattttgg
+     1081 tcatgagatt atcaaaaagg atcttcacct agatcctttt aaattaaaaa tgaagtttta
+     1141 aatcaatcta aagtatatat gagtaaactt ggtctgacag ttaccaatgc ttaatcagtg
+     1201 aggcacctat ctcagcgatc tgtctatttc gttcatccat agttgcctga ctccccgtcg
+     1261 tgtagataac tacgatacgg gagggcttac catctggccc cagtgctgca atgataccgc
+     1321 gagacccacg ctcaccggct ccagatttat cagcaataaa ccagccagcc ggaagggccg
+     1381 agcgcagaag tggtcctgca actttatccg cctccatcca gtctattaat tgttgccggg
+     1441 aagctagagt aagtagttcg ccagttaata gtttgcgcaa cgttgttgcc attgctacag
+     1501 gcatcgtggt gtcacgctcg tcgtttggta tggcttcatt cagctccggt tcccaacgat
+     1561 caaggcgagt tacatgatcc cccatgttgt gcaaaaaagc ggttagctcc ttcggtcctc
+     1621 cgatcgttgt cagaagtaag ttggccgcag tgttatcact catggttatg gcagcactgc
+     1681 ataattctct tactgtcatg ccatccgtaa gatgcttttc tgtgactggt gagtactcaa
+     1741 ccaagtcatt ctgagaatag tgtatgcggc gaccgagttg ctcttgcccg gcgtcaatac
+     1801 gggataatac cgcgccacat agcagaactt taaaagtgct catcattgga aaacgttctt
+     1861 cggggcgaaa actctcaagg atcttaccgc tgttgagatc cagttcgatg taacccactc
+     1921 gtgcacccaa ctgatcttca gcatctttta ctttcaccag cgtttctggg tgagcaaaaa
+     1981 caggaaggca aaatgccgca aaaaagggaa taagggcgac acggaaatgt tgaatactca
+     2041 tactcttcct ttttcaatat tattgaagca tttatcaggg ttattgtctc atgagcggat
+     2101 acatatttga atgtatttag aaaaataaac aaataggggt tccgcgcaca tttccccgaa
+     2161 aagtgccacc tgacgtctaa gaaaccatta ttatcatgac attaacctat aaaaataggc
+     2221 gtatcacgag gccctttcgt c
+//

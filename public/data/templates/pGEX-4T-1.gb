@@ -1,0 +1,55 @@
+LOCUS       pGEX-4T-1            1158 bp    DNA     circular SYN 28-AUG-2026
+DEFINITION  GST-fusion expression vector with thrombin cleavage site and tac promoter
+ACCESSION   pGEX-4T-1
+VERSION     pGEX-4T-1.1
+KEYWORDS    .
+SOURCE      Synthetic bacterial vector
+  ORGANISM  Synthetic bacterial vector
+            .
+FEATURES             Location/Qualifiers
+     promoter        171..201
+                     /label="Ptac promoter"
+                     /note="Hybrid promoter combining -35 region of trp and -10 
+                     of lacUV5"
+     tag             259..918
+                     /label="GST tag"
+                     /note="Glutathione S-transferase tag for affinity purificat
+                     ion & solubility"
+                     /gene="GST"
+                     /product="Glutathione S-transferase"
+     CDS             919..936
+                     /label="Thrombin cleavage site"
+                     /note="LVPRGS cleavage site for protease removal of GST tag
+                     "
+     resistance      complement(1301..2161)
+                     /label="AmpR (bla)"
+                     /note="Beta-lactamase confers ampicillin resistance"
+                     /gene="bla"
+                     /product="beta-lactamase"
+     CDS             complement(3301..4381)
+                     /label="lacIq repressor"
+                     /note="Overexpressing mutant of the lac repressor"
+                     /gene="lacIq"
+                     /product="lacI repressor"
+ORIGIN
+        1 acgttatcga ctgcacggtg caccaatgct tctggcgtca ggcagccatc ggaagctgtg
+       61 gtatggctgt gcaggtcgta aatcactgca taattcgtgt cgctcaaggc gcactcccgt
+      121 tctggataat gttttttgcg ccgacatcat aacggttctg gcaaatattc tgaaatgagc
+      181 tgttgacaat taatcatcgg ctcgtataat gtgtggaatt gtgagcggat aacaatttca
+      241 cacaggaaac agtattcatg tcccctatac taggttattg gaaaattaag ggccttgtgc
+      301 aacccactcg acttcttttg gaatatcttg aagaaaaata tgaagagcat ttgtatgagc
+      361 gcgatgaagg tgataaatgg cgaaacaaaa agtttgaatt gggtttggag tttcccaatc
+      421 ttccttatta tattgatggt gatgttaaat taacacagtc tatggccatc atacgttata
+      481 tagctgacaa gcacaacatg ttgggtggtt gtccaaaaga gcgtgcagag atttcaatgc
+      541 ttgaaggagc ggttttggat attagatacg gtgtttcgag aattgcatat agtaaagact
+      601 ttgaaactct caaagttgat tttcttagca agctacctga aatgctgaaa atgttcgaag
+      661 atcgtttatg tcataaaaca tatttaaatg gtgatcatgt aacccatcct gacttcatgt
+      721 tgtatgacgc tcttgatgtt gttttataca tggacccaat gtgcctggat gcgttcccaa
+      781 aattagtttg ttttaaaaaa cgtattgaag ctatcccaca aattgataag tacttgaaat
+      841 ccagcaagta tatagcatgg cctttgcagg gctggcaagc cacgtttggt ggtggcgacc
+      901 atcctccaaa atcggatctg gttccgcgtg gatccccggg aattcatcgt gactgactga
+      961 cgatctgcct cgcgcgtttc ggtgatgacg gtgaaaacct ctgacacatg cagctcccgg
+     1021 agacggtcac agcttgtctg taagcggatg ccgggagcag acaagcccgt cagggcgcgt
+     1081 cagcgggtgt tggcgggtgt cggggctggc ttaactatgc ggcatcagag cagattgtac
+     1141 tgagagtgca ccatatgc
+//
